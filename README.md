@@ -8,11 +8,11 @@
 ## 🎥 Watch Complete Video
 
 [![Watch the video](https://img.youtube.com/vi/7Gxu-VCPJ0A/maxresdefault.jpg)](https://www.youtube.com/watch?v=7Gxu-VCPJ0A)
-
-**What's inside (17 Phases + Capstone):**
+     
+**What's inside (17 Phases + Capstone):**         
 
 The roadmap starts from absolute zero and goes all the way to production-grade AI architecture. Here's the breakdown:
-
+    
 - **Phase 0** - Mindset: AI Engineer vs ML Engineer, market demand 2026
 - **Phase 1** - Python (including async/await for AI APIs - most roadmaps miss this)
 - **Phase 2** - Math & Stats (linear algebra, calculus, probability, optimization)
