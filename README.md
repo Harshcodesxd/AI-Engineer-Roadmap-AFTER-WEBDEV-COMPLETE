@@ -81,19 +81,19 @@ An AI Engineer is **not** a data scientist or ML researcher. You are the bridge 
 | Product + dev expertise | Deep ML/math expertise |
 | **You are this** | Data science role |
 
-### Market Demand 2026
+### Market Demand 2026      
 
 Skills companies are actively hiring for:
 - Multi-LLM orchestration (OpenAI + Claude + Gemini routing)
 - RAG architecture & vector databases
 - AI Agents & agentic systems
 - LLMOps & production monitoring
-- Prompt engineering at scale
+- Prompt engineering at scale       
 - Fine-tuning & PEFT methods
 - MCP (Model Context Protocol)
 - Multimodal AI systems
 - Cost optimization & inference efficiency
-
+    
 ---
 
 ## 🗺️ PHASE 1 - Programming Foundation
@@ -211,9 +211,9 @@ Skills companies are actively hiring for:
 - `merge()`, `concat()`, `melt()`, `pivot()`
 - Parsing dates: `pd.to_datetime()`
 
-### 1.10 Code Quality & Project Structure
+### 1.10 Code Quality & Project Structure     
 
-- Virtual environments: `venv` or `conda`
+- Virtual environments: `venv` or `conda`      
 - `requirements.txt` and `pip freeze`
 - Writing modular code - splitting into files and modules
 - `__init__.py` - making a folder a package
